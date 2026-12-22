@@ -2,7 +2,6 @@
 
 A desktop race-strategy game built with **Java** and **Swing** in which three cars race at the same time, each running on its own thread. You play the team strategist: decide **when** each car pits and **which tyre** it gets. Tyres wear every lap, worn tyres make the car slower, and only one car can use the pit lane at a time.
 
-Built as the **Alternate Assessment Tool (AAT) mini-project** for **Object Oriented Java Programming (26CS3PCOOP)**, BMS College of Engineering, Department of CSE, 2026–2027.
 
 ![Race start](screenshots/race-start.png)
 
@@ -141,12 +140,4 @@ On Windows, open the project folder in File Explorer, type `cmd` in the address 
 
 ---
 
-## Team
-| Name | USN |
-|---|---|
-| Vaanya Agarwal | 1BF25CS291 |
-| Vaishnavi Sendilraj | 1BF25CS292 |
-| U Nikhila Sai | 1BF25CS288 |
-| Vidya Rohit | 1BF25CS296 |
 
-**Faculty in charge:** Pradeep Sadanand, Assistant Professor, Department of CSE, BMS College of Engineering
